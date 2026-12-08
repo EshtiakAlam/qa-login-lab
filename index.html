@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Optimizely snippet, project 5495755429904384 ("[DO NOT TOUCH] zahid - wx lab"). Must stay first and synchronous. -->
+  <script src="https://cdn.optimizely.com/js/5495755429904384.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>QA Login Lab: Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login">
+    <div class="login-card">
+      <h1>Sign in</h1>
+      <p>Sign in to your QA Login Lab account.</p>
+      <form id="login-form" novalidate>
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <p id="login-error" role="alert" hidden>Incorrect username or password.</p>
+        <button type="submit">Sign in</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="app" hidden></div>
+
+  <template id="app-template">
+    <nav class="nav">
+      <a class="brand" href="index.html">QA Login Lab</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="pricing.html">Pricing</a>
+      <button id="logout" class="secondary" type="button">Log out</button>
+    </nav>
+    <main>
+      <section id="hero">
+        <h1 id="hero-title">Everything your team needs to ship</h1>
+        <p id="hero-subtitle">Simple tools for planning, tracking and launching your work.</p>
+        <a id="hero-cta" class="button" href="pricing.html">See pricing</a>
+      </section>
+
+      <section id="products">
+        <h2>Popular items</h2>
+        <div class="grid">
+          <div id="product-1" class="card product-card">
+            <h3 class="product-title">Starter Kit</h3>
+            <p class="price">$19</p>
+            <button class="add-to-cart" type="button">Add to cart</button>
+          </div>
+          <div id="product-2" class="card product-card">
+            <h3 class="product-title">Team Bundle</h3>
+            <p class="price">$49</p>
+            <button class="add-to-cart" type="button">Add to cart</button>
+          </div>
+          <div id="product-3" class="card product-card">
+            <h3 class="product-title">Pro Toolkit</h3>
+            <p class="price">$99</p>
+            <button class="add-to-cart" type="button">Add to cart</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup">
+        <h2>Get updates</h2>
+        <form id="signup-form" onsubmit="event.preventDefault()">
+          <input id="signup-email" type="email" name="email" placeholder="you@example.com" aria-label="Email">
+          <button id="signup-submit" type="submit">Subscribe</button>
+        </form>
+      </section>
+    </main>
+    <footer id="footer">QA Login Lab. A test site with fake data.</footer>
+  </template>
+
+  <script src="site.js"></script>
+</body>
+</html>
